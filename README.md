@@ -43,4 +43,4 @@ python voice_meeting.py --mute      # text-only meeting
 Setup details for Windows: [VOICE.md](VOICE.md).
 
 ## Hire me to build yours
-I build Claude Code setups and Claude-powered workflow agents for teams. Contact: [add your Upwork profile link]
+I build Claude Code setups and Claude-powered workflow agents for teams. [Hire me on Upwork](https://www.upwork.com/freelancers/~014013d269bf4ee996)
